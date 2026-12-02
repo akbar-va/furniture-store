@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Marble Top Coffee Table">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7f3ec"/>
+      <stop offset="100%" stop-color="#eae2d6"/>
+    </linearGradient>
+    <linearGradient id="marble" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#f3f1ed"/>
+      <stop offset="100%" stop-color="#e3dfd9"/>
+    </linearGradient>
+    <linearGradient id="walnutBase" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6e482d"/>
+      <stop offset="100%" stop-color="#4e311d"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg6)"/>
+  <ellipse cx="400" cy="596" rx="235" ry="26" fill="#2c241b" opacity="0.13"/>
+  <!-- Crossed sculptural walnut base -->
+  <rect x="242" y="420" width="26" height="168" rx="6" transform="rotate(14 255 504)" fill="url(#walnutBase)"/>
+  <rect x="532" y="420" width="26" height="168" rx="6" transform="rotate(-14 545 504)" fill="url(#walnutBase)"/>
+  <rect x="387" y="418" width="26" height="175" rx="6" fill="#3f2616"/>
+  <rect x="240" y="514" width="320" height="18" rx="6" fill="url(#walnutBase)"/>
+  <!-- Marble edge thickness -->
+  <ellipse cx="400" cy="406" rx="252" ry="68" fill="#cfc9c0"/>
+  <!-- Marble top surface -->
+  <ellipse cx="400" cy="390" rx="252" ry="68" fill="url(#marble)" stroke="#dbd5cc" stroke-width="2"/>
+  <!-- Subtle Carrara veining -->
+  <g stroke="#b8b2a8" stroke-width="2" fill="none" opacity="0.55">
+    <path d="M210,395 C270,375 330,410 410,382 C475,360 525,388 595,374"/>
+    <path d="M265,425 C330,415 395,432 485,405"/>
+    <path d="M320,355 C360,368 410,348 470,362"/>
+  </g>
+  <!-- Art book & cup styling -->
+  <rect x="310" y="366" width="96" height="18" rx="3" fill="#8c4a27"/>
+  <rect x="316" y="352" width="84" height="14" rx="3" fill="#e8dfd2"/>
+</svg>

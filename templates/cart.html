@@ -1,0 +1,94 @@
+{% extends "base.html" %}
+
+{% block title %}Your Cart — Atelier Oak{% endblock %}
+
+{% block content %}
+<section class="container cart-page">
+  <div class="cart-header">
+    <div>
+      <p class="eyebrow">Shopping Bag</p>
+      <h1>Your Selected Furniture</h1>
+    </div>
+    <a href="{{ url_for('index') }}" class="btn btn-outline">Continue Shopping</a>
+  </div>
+
+  {% if items %}
+    <div class="cart-layout">
+      <div class="cart-items">
+        {% for item in items %}
+          <article class="cart-item">
+            <a href="{{ url_for('product_detail', product_id=item.product.id) }}" class="cart-thumb">
+              <img src="{{ url_for('static', filename=item.product.image) }}" alt="{{ item.product.name }}">
+            </a>
+
+            <div class="cart-item-details">
+              <span class="category-tag">{{ item.product.category }}</span>
+              <h2>
+                <a href="{{ url_for('product_detail', product_id=item.product.id) }}">
+                  {{ item.product.name }}
+                </a>
+              </h2>
+              <p class="product-material">{{ item.product.material }}</p>
+              <p class="cart-unit-price">{{ item.product.price|currency }} each</p>
+            </div>
+
+            <div class="cart-item-controls">
+              <form action="{{ url_for('update_cart', product_id=item.product.id) }}" method="post" class="qty-form">
+                <label for="qty-{{ item.product.id }}" class="sr-only">Quantity</label>
+                <input
+                  id="qty-{{ item.product.id }}"
+                  type="number"
+                  name="quantity"
+                  min="1"
+                  max="20"
+                  value="{{ item.quantity }}"
+                >
+                <button type="submit" class="btn btn-outline btn-sm">Update</button>
+              </form>
+
+              <p class="cart-line-total">{{ item.line_total|currency }}</p>
+
+              <form action="{{ url_for('remove_from_cart', product_id=item.product.id) }}" method="post">
+                <button type="submit" class="btn-link-danger">Remove</button>
+              </form>
+            </div>
+          </article>
+        {% endfor %}
+      </div>
+
+      <aside class="cart-summary">
+        <h2>Order Summary</h2>
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <span>{{ subtotal|currency }}</span>
+        </div>
+        <div class="summary-row">
+          <span>Shipping</span>
+          <span>{% if shipping == 0 %}Free{% else %}{{ shipping|currency }}{% endif %}</span>
+        </div>
+        <div class="summary-row summary-total">
+          <span>Estimated Total</span>
+          <span>{{ total|currency }}</span>
+        </div>
+        <p class="summary-note">
+          {% if subtotal >= 1000 %}
+            Your order qualifies for complimentary white-glove delivery.
+          {% else %}
+            Add {{ (1000 - subtotal)|currency }} more for free white-glove delivery.
+          {% endif %}
+        </p>
+
+        <form action="{{ url_for('clear_cart') }}" method="post">
+          <button type="submit" class="btn btn-outline btn-block">Clear Cart</button>
+        </form>
+      </aside>
+    </div>
+  {% else %}
+    <div class="empty-state">
+      <h2>Your cart is currently empty</h2>
+      <p>Browse our Sofas, Beds, Tables, and Chairs to furnish your space.</p>
+      <a href="{{ url_for('index') }}" class="btn btn-primary">Explore Catalog</a>
+    </div>
+  {% endif %}
+</section>
+{% endblock %}

@@ -1,0 +1,82 @@
+{% extends "base.html" %}
+
+{% block title %}{{ product.name }} — Atelier Oak{% endblock %}
+
+{% block content %}
+<section class="container detail-page">
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <a href="{{ url_for('index') }}">All Furniture</a>
+    <span aria-hidden="true">/</span>
+    <a href="{{ url_for('index', category=product.category) }}">{{ product.category }}</a>
+    <span aria-hidden="true">/</span>
+    <span>{{ product.name }}</span>
+  </nav>
+
+  <div class="detail-grid">
+    <div class="detail-media">
+      <img src="{{ url_for('static', filename=product.image) }}" alt="{{ product.name }}">
+      {% if product.badge %}
+        <span class="product-badge">{{ product.badge }}</span>
+      {% endif %}
+    </div>
+
+    <div class="detail-info">
+      <a href="{{ url_for('index', category=product.category) }}" class="category-tag">
+        {{ product.category }}
+      </a>
+      <h1>{{ product.name }}</h1>
+      <p class="detail-price">{{ product.price|currency }}</p>
+      <p class="detail-description">{{ product.description }}</p>
+
+      <dl class="spec-list">
+        <div class="spec-row">
+          <dt>Materials</dt>
+          <dd>{{ product.material }}</dd>
+        </div>
+        <div class="spec-row">
+          <dt>Dimensions</dt>
+          <dd>{{ product.dimensions }}</dd>
+        </div>
+        <div class="spec-row">
+          <dt>Delivery</dt>
+          <dd>Free white-glove delivery on orders over $1,000</dd>
+        </div>
+      </dl>
+
+      <div class="detail-actions">
+        <form action="{{ url_for('add_to_cart', product_id=product.id) }}" method="post">
+          <input type="hidden" name="next" value="{{ url_for('cart_view') }}">
+          <button type="submit" class="btn btn-primary btn-lg">Add to Cart</button>
+        </form>
+        <a href="{{ url_for('index', category=product.category) }}" class="btn btn-outline btn-lg">
+          More {{ product.category }}
+        </a>
+      </div>
+    </div>
+  </div>
+
+  {% if related_products %}
+    <div class="related-section">
+      <h2>More in {{ product.category }}</h2>
+      <div class="product-grid product-grid-compact">
+        {% for item in related_products %}
+          <article class="product-card">
+            <a href="{{ url_for('product_detail', product_id=item.id) }}" class="product-image-wrap">
+              <img src="{{ url_for('static', filename=item.image) }}" alt="{{ item.name }}">
+            </a>
+            <div class="product-body">
+              <div class="product-meta">
+                <span class="category-tag">{{ item.category }}</span>
+                <span class="product-price">{{ item.price|currency }}</span>
+              </div>
+              <h3 class="product-title">
+                <a href="{{ url_for('product_detail', product_id=item.id) }}">{{ item.name }}</a>
+              </h3>
+            </div>
+          </article>
+        {% endfor %}
+      </div>
+    </div>
+  {% endif %}
+</section>
+{% endblock %}

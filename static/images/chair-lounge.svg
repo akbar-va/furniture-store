@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Mid-Century Lounge Armchair">
+  <defs>
+    <linearGradient id="bg7" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7f3ec"/>
+      <stop offset="100%" stop-color="#eae1d3"/>
+    </linearGradient>
+    <linearGradient id="leather" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b56537"/>
+      <stop offset="100%" stop-color="#874420"/>
+    </linearGradient>
+    <linearGradient id="leatherLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c97745"/>
+      <stop offset="100%" stop-color="#9b5128"/>
+    </linearGradient>
+    <linearGradient id="walnutChair" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#694328"/>
+      <stop offset="100%" stop-color="#482c19"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg7)"/>
+  <ellipse cx="400" cy="614" rx="195" ry="24" fill="#2c241b" opacity="0.13"/>
+  <!-- Back legs -->
+  <polygon points="270,455 290,455 262,598 242,598" fill="#3f2615"/>
+  <polygon points="510,455 530,455 558,598 538,598" fill="#3f2615"/>
+  <!-- Backrest cushion -->
+  <rect x="258" y="226" width="284" height="198" rx="34" fill="url(#leather)"/>
+  <rect x="276" y="244" width="248" height="162" rx="26" fill="url(#leatherLight)"/>
+  <!-- Tufting dimples -->
+  <circle cx="348" cy="318" r="5" fill="#6b3315"/>
+  <circle cx="452" cy="318" r="5" fill="#6b3315"/>
+  <!-- Seat cushion -->
+  <rect x="242" y="408" width="316" height="72" rx="20" fill="url(#leatherLight)" stroke="#753819" stroke-width="2"/>
+  <!-- Walnut frame & armrests -->
+  <rect x="224" y="470" width="352" height="22" rx="8" fill="url(#walnutChair)"/>
+  <path d="M220,378 Q220,362 246,362 L274,362 L274,386 L244,386 L244,485 L220,485 Z" fill="url(#walnutChair)"/>
+  <path d="M580,378 Q580,362 554,362 L526,362 L526,386 L556,386 L556,485 L580,485 Z" fill="url(#walnutChair)"/>
+  <!-- Front legs -->
+  <polygon points="222,482 246,482 224,606 202,606" fill="url(#walnutChair)"/>
+  <polygon points="554,482 578,482 598,606 576,606" fill="url(#walnutChair)"/>
+</svg>

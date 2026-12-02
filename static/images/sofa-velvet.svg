@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Velvet Chesterfield Sofa">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7f3ec"/>
+      <stop offset="100%" stop-color="#e8dfd3"/>
+    </linearGradient>
+    <linearGradient id="velvet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2c6b54"/>
+      <stop offset="60%" stop-color="#1e503e"/>
+      <stop offset="100%" stop-color="#153a2d"/>
+    </linearGradient>
+    <linearGradient id="velvetLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#357d63"/>
+      <stop offset="100%" stop-color="#205643"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d6b265"/>
+      <stop offset="100%" stop-color="#9d7b33"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg2)"/>
+  <ellipse cx="400" cy="605" rx="295" ry="26" fill="#1e2420" opacity="0.13"/>
+  <!-- Brass legs -->
+  <polygon points="158,526 174,526 164,598 150,598" fill="url(#brass)"/>
+  <polygon points="626,526 642,526 650,598 636,598" fill="url(#brass)"/>
+  <!-- Back frame -->
+  <rect x="135" y="295" width="530" height="175" rx="34" fill="url(#velvet)"/>
+  <!-- Rolled arms -->
+  <rect x="98" y="308" width="94" height="205" rx="44" fill="url(#velvetLight)"/>
+  <rect x="608" y="308" width="94" height="205" rx="44" fill="url(#velvetLight)"/>
+  <circle cx="145" cy="355" r="36" fill="#275f4b" stroke="#183f31" stroke-width="2"/>
+  <circle cx="655" cy="355" r="36" fill="#275f4b" stroke="#183f31" stroke-width="2"/>
+  <!-- Seat base -->
+  <rect x="135" y="445" width="530" height="84" rx="16" fill="url(#velvet)"/>
+  <!-- Seat cushions -->
+  <rect x="186" y="422" width="208" height="58" rx="14" fill="url(#velvetLight)" stroke="#163b2d" stroke-width="2"/>
+  <rect x="406" y="422" width="208" height="58" rx="14" fill="url(#velvetLight)" stroke="#163b2d" stroke-width="2"/>
+  <!-- Tufting buttons -->
+  <g fill="#112e23" opacity="0.85">
+    <circle cx="235" cy="336" r="5"/><circle cx="315" cy="336" r="5"/><circle cx="395" cy="336" r="5"/><circle cx="475" cy="336" r="5"/><circle cx="555" cy="336" r="5"/>
+    <circle cx="275" cy="374" r="5"/><circle cx="355" cy="374" r="5"/><circle cx="435" cy="374" r="5"/><circle cx="515" cy="374" r="5"/>
+    <circle cx="235" cy="402" r="5"/><circle cx="315" cy="402" r="5"/><circle cx="395" cy="402" r="5"/><circle cx="475" cy="402" r="5"/><circle cx="555" cy="402" r="5"/>
+  </g>
+</svg>

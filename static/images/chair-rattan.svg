@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Woven Rattan Dining Chair">
+  <defs>
+    <linearGradient id="bg8" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7f3ec"/>
+      <stop offset="100%" stop-color="#ebe2d5"/>
+    </linearGradient>
+    <linearGradient id="beech" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d2aa77"/>
+      <stop offset="100%" stop-color="#b18551"/>
+    </linearGradient>
+    <pattern id="cane" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect width="14" height="14" fill="#dfbe8b"/>
+      <path d="M0,7 L14,7 M7,0 L7,14" stroke="#b98f55" stroke-width="2"/>
+      <path d="M0,0 L14,14 M14,0 L0,14" stroke="#caa268" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg8)"/>
+  <ellipse cx="400" cy="616" rx="170" ry="22" fill="#2c241b" opacity="0.12"/>
+  <!-- Back posts -->
+  <polygon points="280,224 300,224 282,600 264,600" fill="#a67a48"/>
+  <polygon points="500,224 520,224 536,600 518,600" fill="#a67a48"/>
+  <!-- Curved backrest rail -->
+  <path d="M266,228 Q400,192 534,228 L530,282 Q400,250 270,282 Z" fill="url(#beech)"/>
+  <!-- Cane backrest inlay -->
+  <path d="M294,236 Q400,208 506,236 L504,272 Q400,248 296,272 Z" fill="url(#cane)"/>
+  <!-- Stretchers -->
+  <rect x="275" y="514" width="250" height="12" rx="5" fill="#9d7242"/>
+  <!-- Seat frame -->
+  <polygon points="274,412 526,412 552,446 248,446" fill="url(#beech)"/>
+  <!-- Woven rattan seat -->
+  <polygon points="286,416 514,416 534,440 266,440" fill="url(#cane)"/>
+  <rect x="248" y="444" width="304" height="20" rx="6" fill="url(#beech)"/>
+  <!-- Front legs -->
+  <polygon points="254,462 276,462 256,610 236,610" fill="url(#beech)"/>
+  <polygon points="524,462 546,462 564,610 544,610" fill="url(#beech)"/>
+</svg>
